@@ -1,76 +1,47 @@
-# Hi there 👋, I'm Akshat Sharma
+# Akshat Sharma
 
-🎓 Computer Science Undergraduate at IIIT Vadodara (CPI: 9.17/10)
+**AI Software Engineer Intern @ HelloPixels | B.Tech CSE @ IIIT Vadodara ’27**
 
-💡 Passionate about AI Systems, Agentic Workflows, Backend Engineering, Distributed Systems, and Applied Machine Learning.
+I build AI-enabled products and backend systems using Python, FastAPI, LangGraph, Docker, and Kubernetes. My current work includes RAG applications, agentic workflows, asynchronous document-ingestion pipelines, and cloud-native AI infrastructure.
 
-🚀 Currently working as an AI Software Engineer Intern, building scalable RAG systems, intelligent agents, and cloud-native AI infrastructure.
+I am particularly interested in **AI product engineering, backend systems, developer tools, applied machine learning, and distributed systems**.
 
----
+## Featured Work
 
-## 🔧 Tech Stack
+### [ArchAgent](https://github.com/AkshatSharma25/ArchAgent)
+A LangGraph-based system that converts product requirements into structured software-architecture artifacts through requirements, design, critique, and diagram-generation workflows.
 
-**Languages**
-- Python
-- C++
-- JavaScript
-- HTML/CSS
+`Python` `FastAPI` `LangGraph` `LangChain` `FAISS` `Pydantic` `Streamlit`
 
-**AI & Machine Learning**
-- PyTorch
-- LangChain
-- LangGraph
-- RAG Systems
-- Generative AI
-- YOLOv8
+### [ColorGANime](https://github.com/AkshatSharma25/ColorGANimeBackend)
+A PyTorch and Flask application that fragments grayscale comic pages into panels, colorizes them using a Pix2Pix-style model, and reconstructs the resulting page.
 
-**Backend & Cloud**
-- FastAPI
-- Flask
-- Express.js
-- Docker
-- Kubernetes
-- Linux
+`Python` `PyTorch` `Flask` `Computer Vision` `Image Processing`
 
-**Frontend**
-- React.js
-- Next.js
-- Tailwind CSS
+### [BlenderGrid](https://github.com/AkshatSharma25/BlenderGrid-3D-render-farm)
+A distributed rendering prototype that coordinates Blender workloads across multiple machines through separate client, server, and render-node components.
 
----
+`Python` `Flask` `Next.js` `Blender` `Distributed Systems`
 
-## 🚀 Featured Projects
+## Technical Skills
 
-### 🏗️ ArchAgent
-Agentic AI system that converts product ideas into complete software architecture documents using multi-agent workflows and RAG.
+- **Languages:** Python, C++, JavaScript
+- **AI/ML:** PyTorch, LangChain, LangGraph, RAG, generative AI
+- **Backend:** FastAPI, Flask, Express.js, REST APIs
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Infrastructure:** Docker, Kubernetes, Linux, Git and GitHub
 
-### 🚗 Geometry-Aware Perception for Autonomous Driving
-Autonomous driving perception pipeline featuring lane segmentation, road geometry estimation, and multi-view object detection.
+## Current Availability
 
-### 🎨 ColorGANime
-GAN-based comic colorization platform that automatically transforms grayscale comic panels into vibrant colored artwork.
+- **Remote part-time software/AI engineering internship:** Available immediately
+- **Full-time software/AI engineering internship:** January 2027
+- **Graduate software/AI engineering roles:** May 2027
 
-### ☁️ BlenderGrid
-Distributed 3D render farm built for scalable Blender rendering across multiple machines.
+## Contact
 
-### 🗳️ Cryptography-Based Multi-Party Voting System
-Secure electronic voting system leveraging homomorphic encryption, secret sharing, blockchain, and cryptographic verification.
+- [LinkedIn](https://www.linkedin.com/in/akshatsharma19)
+- [Email](mailto:sharmakshat19@gmail.com)
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AkshatSharma25&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkshatSharma25&layout=compact" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-- LinkedIn: linkedin.com/in/akshatsharma19
-
----
-
-> Building intelligent systems that scale from research prototypes to production.
+*Building reliable AI-enabled software—from retrieval and agent workflows to APIs and deployment.*
